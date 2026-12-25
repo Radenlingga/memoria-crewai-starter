@@ -1,0 +1,35 @@
+{
+  "type": "memoria-receipt",
+  "receipt_version": 1,
+  "memory_id": "mem-7701a1078660c8687883e76346fccb06",
+  "version": 1,
+  "status": "waiting_for_batch",
+  "status_detail": "Recorded. It goes into the next hourly batch (built a few minutes past each hour, UTC); call get_receipt after that for its proof.",
+  "signed_content": "memoria-memory-v1|{\"account\":\"radenlingga\",\"agent_id\":\"main\",\"confidence\":\"medium\",\"created_at\":\"2026-12-23T12:24:28+00:00\",\"id\":\"mem-7701a1078660c8687883e76346fccb06\",\"note\":\"CrewAI Memoria starter cross-run test: the launch code word is kestrel.\",\"reason\":\"Framework starter integration test run 1\",\"topic\":\"crewai/cross-run-test\",\"updated_at\":null,\"updated_by\":null}",
+  "content_sha256": "5c428a5384c8cb30f2d367ab0b8394b1bfa83b883540636cb6b460f005ca6ccb",
+  "server_signature": {
+    "algorithm": "ed25519",
+    "signed_by": "radenlingga/main",
+    "public_key": "7BYAX9W14VjHbyWNV9LF_iCzX4AGRHSWM2tUOE68d8c",
+    "signature": "0DF1-g2-_w7N5_ApiyWWqC7uJExfwxGcOYT6BJTF7cVjhPxd6HPzgTkCI_vGcduzjb4Z4fm5VI7TVkXwl8DvBg",
+    "signed_at": "2026-12-23T12:24:28+00:00"
+  },
+  "wallet_signature": null,
+  "leaf": {
+    "salt": "0xe0793b61ef0719a30396c8a912635d42a95930cb87782505f7f66f3d2b41c716",
+    "data": {
+      "v": 1,
+      "seq": null,
+      "kind": "version",
+      "memory_id": "mem-7701a1078660c8687883e76346fccb06",
+      "version": 1,
+      "at": "2026-12-23T12:24:28+00:00",
+      "content_sha256": "5c428a5384c8cb30f2d367ab0b8394b1bfa83b883540636cb6b460f005ca6ccb",
+      "server_signature": "0df1-g2-_w7n5_apiywwqc7ujexfwxgcoyt6bjtf7cvjhpxd6hpzgtkci_vgcduzjb4z4fm5vi7tvkxwl8dvbg",
+      "wallet_signature": ""
+    },
+    "hash": null
+  },
+  "anchor": null,
+  "how_to_verify": "Keep this receipt. Check it without Memoria with `python receipts.py verify <file>` or `memoria-agent receipt verify <file>`: the content hash, the signatures, the leaf, the Merkle proof and the root on chain."
+}
